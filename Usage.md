@@ -12,4 +12,12 @@ using namepsace PROSLogger;
 Manager::setLevel(LogLevel::DEBUG);
 Logger log("PROSLogger");
 ```
+# Usage of logger
+- When logger is inilatized you will be able to use logger
 
+```c++
+log.debug("Debug Level");
+log.info("Info Level");
+log.warn("Warn Level");
+log.error("Error Level");
+```
