@@ -44,5 +44,5 @@ void logger_subscriber(PROSLogger::LoggerEvent event) {
     std::count << "Received Event from " << event.groupId << " with the message: " << event.message << std::endl;
 }
 
-PROSLogger::Manager::subscribe();
+PROSLogger::Manager::subscribe(logger_subscriber);
 ```
