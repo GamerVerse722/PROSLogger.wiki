@@ -58,7 +58,7 @@ log.debug("Debug Level");
 // result: None
 
 log.info("Info Level");
-// result: none
+// result: None
 
 log.warn("Warn Level");
 // result: Received Event from PROSLogger with the message: Warn Level
