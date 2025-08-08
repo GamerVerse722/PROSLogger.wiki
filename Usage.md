@@ -3,6 +3,7 @@
 - For people who uses PROSLogger in your api depot you have to make sure you don't set the log level and let the user set the debug level.
 
 ```c++
-PROSLogger::Manager::setLevel(PROSLogger::LogLevel::DEBUG);
-PROSLogger::Logger log("PROSLogger");
+    PROSLogger::Manager::setLevel(PROSLogger::LogLevel::DEBUG);
+    PROSLogger::Logger log("PROSLogger");
 ```
+
