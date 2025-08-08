@@ -31,6 +31,7 @@ log.error("Error Level");
 
 # Usage of Manager
 - The manager can be used to register events so that when a log happens it runs a function with the logging data.
+- It can also be used to disabled output to console.
 ```c++
 struct LoggerEvent {
     LogLevel level;
@@ -50,4 +51,18 @@ PROSLogger::Manager::subscribe(logger_subscriber);
 PROSLogger::Manager::subscribe([&](const PROSLogger::LoggerEvent event) {
     std::count << "Received Event from " << event.groupId << " with the message: " << event.message << std::endl;
 });
+
+PROSLogger::Manager::setLevel(PROSLogger:LogLevel::WARN);
+
+log.debug("Debug Level");
+// result: None
+
+log.info("Info Level");
+// result: none
+
+log.warn("Warn Level");
+// result: Received Event from PROSLogger with the message: Warn Level
+
+log.error("Error Level");
+// result: Received Event from PROSLogger with the message: Error Level
 ```
