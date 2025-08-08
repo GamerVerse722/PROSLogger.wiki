@@ -1,5 +1,5 @@
 # Initialization
-- When starting with PROSLogger you will have to set the Manager log level and create your instance of a logger
+- When starting with PROSLogger you will have to set the Manager log level and create your instance of a logger..
 - For people who uses PROSLogger in your api depot you have to make sure you don't set the log level and let the user set the debug level.
 
 ```c++
@@ -13,7 +13,7 @@ Manager::setLevel(LogLevel::DEBUG);
 Logger log("PROSLogger");
 ```
 # Usage of Logger
-- When logger is inilatized you will be able to use logger
+- When logger is initialized you will be able to use logger
 
 ```c++
 log.debug("Debug Level");
@@ -30,3 +30,13 @@ log.error("Error Level");
 ```
 
 # Usage of Manager
+- The manager can be used to register events so that when a log happens it runs a function with the logging data.
+
+```c++
+struct LoggerEvent {
+    LogLevel level;
+    std::string groupId;
+    std::string message;
+    std::string formattedMessage;
+};
+```
