@@ -54,6 +54,7 @@ PROSLogger::Manager::subscribe([&](const PROSLogger::LoggerEvent event) {
 });
 
 PROSLogger::Manager::setLevel(PROSLogger:LogLevel::WARN);
+PROSLogger::Manager::setConsoleEnabled(false);
 
 log.debug("Debug Level");
 // result: None
