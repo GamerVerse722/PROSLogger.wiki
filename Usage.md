@@ -18,16 +18,16 @@ Logger log("PROSLogger");
 
 ```c++
 log.debug("Debug Level");
-// result: [00:00:00] [Debug] [PROSLogger] Debug Level
+// result: [00:00:000] [Debug] [PROSLogger] Debug Level
 
 log.info("Info Level");
-// result: [00:00:00] [Info] [PROSLogger] Info Level
+// result: [00:00:000] [Info] [PROSLogger] Info Level
 
 log.warn("Warn Level");
-// result: [00:00:00] [Warn] [PROSLogger] Warn Level
+// result: [00:00:000] [Warn] [PROSLogger] Warn Level
 
 log.error("Error Level");
-// result: [00:00:00] [Error] [PROSLogger] Error Level
+// result: [00:00:000] [Error] [PROSLogger] Error Level
 ```
 
 # Usage of Manager
